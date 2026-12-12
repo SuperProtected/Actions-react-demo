@@ -1,7 +1,7 @@
 name: Test Project
 on: push
 jobs:
-  testing job:
+  testing_job:
     runs-on: ubuntu-latest
     steps:
       - name: Get code
@@ -14,7 +14,7 @@ jobs:
         run: npm ci
       - name: Run tests
         run: npm test
-  deployment job:
+  deployment_job:
     runs-on: ubuntu-latest
     steps:
       - name: Get code
